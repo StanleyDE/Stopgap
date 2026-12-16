@@ -9,5 +9,8 @@ namespace Stopgap
 
         [Description("Removes the surface pocket dimension exits inside the locked CASSIE building and next to the pit.")]
         public bool PocketExits { get; set; } = true;
+
+        [Description("The surface backup generator no longer opens elevator doors with no elevator behind them.")]
+        public bool ElevatorShafts { get; set; } = true;
     }
 }
