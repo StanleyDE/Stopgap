@@ -23,6 +23,7 @@ namespace Stopgap
         public override void Enable()
         {
             TryEnable(Config.Protect079Glass, nameof(Config.Protect079Glass), () => new Protect079Glass());
+            TryEnable(Config.PocketExits, nameof(Config.PocketExits), () => new PocketExits());
         }
 
         public override void Disable()
