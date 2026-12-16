@@ -25,6 +25,7 @@ namespace Stopgap
             TryEnable(Config.Protect079Glass, nameof(Config.Protect079Glass), () => new Protect079Glass());
             TryEnable(Config.PocketExits, nameof(Config.PocketExits), () => new PocketExits());
             TryEnable(Config.ElevatorShafts, nameof(Config.ElevatorShafts), () => new ElevatorShafts());
+            TryEnable(Config.MicroOvercharge, nameof(Config.MicroOvercharge), () => new MicroOvercharge());
         }
 
         public override void Disable()

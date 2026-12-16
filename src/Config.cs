@@ -12,5 +12,8 @@ namespace Stopgap
 
         [Description("The surface backup generator no longer opens elevator doors with no elevator behind them.")]
         public bool ElevatorShafts { get; set; } = true;
+
+        [Description("Overcharging the Micro H.I.D. also kills you while wearing SCP-1344.")]
+        public bool MicroOvercharge { get; set; } = true;
     }
 }
