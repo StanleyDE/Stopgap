@@ -15,5 +15,8 @@ namespace Stopgap
 
         [Description("Overcharging the Micro H.I.D. also kills you while wearing SCP-1344.")]
         public bool MicroOvercharge { get; set; } = true;
+
+        [Description("Reuse third-person keycard models instead of piling up a new one on every equip.")]
+        public bool KeycardLeak { get; set; } = true;
     }
 }

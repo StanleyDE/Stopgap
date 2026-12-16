@@ -26,6 +26,7 @@ namespace Stopgap
             TryEnable(Config.PocketExits, nameof(Config.PocketExits), () => new PocketExits());
             TryEnable(Config.ElevatorShafts, nameof(Config.ElevatorShafts), () => new ElevatorShafts());
             TryEnable(Config.MicroOvercharge, nameof(Config.MicroOvercharge), () => new MicroOvercharge());
+            TryEnable(Config.KeycardLeak, nameof(Config.KeycardLeak), () => new KeycardLeak());
         }
 
         public override void Disable()
