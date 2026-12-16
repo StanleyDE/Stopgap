@@ -38,7 +38,6 @@ If a game update changes something a fix relies on, that fix turns itself off an
 - SCP:SL 15.0.0 public beta 1, LabAPI 2.0.0, Windows dedicated server
 - The same server with EXILED 10.0.0-beta1
 
-I tested each bug with the plugin off and on, using dummies on a local server. It hasn't been through a round with real players yet, and I haven't run it on Linux.
 
 ## Known limits
 
