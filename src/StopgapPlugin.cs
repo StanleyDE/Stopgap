@@ -16,7 +16,7 @@ namespace Stopgap
 
         public override string Author => "StanleyDE";
 
-        public override Version Version => new Version(1, 0, 0);
+        public override Version Version => new Version(1, 1, 0);
 
         public override Version RequiredApiVersion => new Version(2, 0, 0);
 
@@ -24,6 +24,7 @@ namespace Stopgap
         {
             TryEnable(Config.Protect079Glass, nameof(Config.Protect079Glass), () => new Protect079Glass());
             TryEnable(Config.PocketExits, nameof(Config.PocketExits), () => new PocketExits());
+            TryEnable(Config.DuplicateScps, nameof(Config.DuplicateScps), () => new DuplicateScps());
             TryEnable(Config.ElevatorShafts, nameof(Config.ElevatorShafts), () => new ElevatorShafts());
             TryEnable(Config.MicroOvercharge, nameof(Config.MicroOvercharge), () => new MicroOvercharge());
             TryEnable(Config.KeycardLeak, nameof(Config.KeycardLeak), () => new KeycardLeak());
