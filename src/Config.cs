@@ -13,6 +13,9 @@ namespace Stopgap
         [Description("No two players get the same SCP at round start.")]
         public bool DuplicateScps { get; set; } = true;
 
+        [Description("You can't ride an elevator back into the facility after the warhead goes off.")]
+        public bool WarheadElevators { get; set; } = true;
+
         [Description("The surface backup generator no longer opens elevator doors with no elevator behind them.")]
         public bool ElevatorShafts { get; set; } = true;
 
