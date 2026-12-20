@@ -7,6 +7,9 @@ namespace Stopgap
         [Description("SCPs can't break the glass in front of SCP-079's recontainment button.")]
         public bool Protect079Glass { get; set; } = true;
 
+        [Description("Gives the surface rooms their right names again. Only does something on the early access build.")]
+        public bool SurfaceRoomNames { get; set; } = true;
+
         [Description("Removes the surface pocket dimension exits inside the locked CASSIE building and next to the pit.")]
         public bool PocketExits { get; set; } = true;
 

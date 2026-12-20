@@ -24,8 +24,9 @@ namespace Stopgap.Fixes
                 Scp106PocketExitFinder.PosesForZoneCache[FacilityZone.Surface] = safe;
         }
 
+        // Checked by prefab, because the room names on the surface are off by one in early access.
         private static bool IsInCassie(Pose exit) =>
-            exit.position.TryGetRoom(out RoomIdentifier room) && room.Name == RoomName.SzCassie;
+            exit.position.TryGetRoom(out RoomIdentifier room) && room.gameObject.name.StartsWith("SZ_CASSIE_ROOM");
 
         // Players come out up to 45 m from the door, on either side of it. One garage door has
         // a narrow ledge and then the pit, and about half of those exits miss the ledge.
